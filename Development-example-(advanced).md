@@ -1,5 +1,3 @@
-# V-Lab SDK for Unity Advanced Development Tutorial
-
 Version 1.0.20240617
 
 In this tutorial you will learn how to use the V-Lab SDK for Unity to set-up a complex, realistic interactive virtual object with multifaceted functionality for use in actual, real-world training applications. In particular, you will create a medical lab specimen shaker with additional heating capabilities. You only will use an original 3D model for the shaker and a variety of components provided by the SDK.
