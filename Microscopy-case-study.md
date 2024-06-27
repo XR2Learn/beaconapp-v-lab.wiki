@@ -1,7 +1,3 @@
-V-Lab is offered in a desktop version, where the user interacts with the virtual environment with the keyboard and the mouse, and a VR version, where the user interacts with an Oculus VR Headset and its handles.
-
-![Screenshot0](https://github.com/XR2Learn/beaconapp-v-lab/assets/48084736/a11e03f3-5857-48bc-b2ca-320cf89586cb)
-
 The experimental procedure currently simulated in V-Lab is the microscoping of a blood cell sample with the use of a photonic microscope. At first, the user needs to set up the microscope, which involves turning on the switch, adjusting the light intensity of the lamp, opening the iris diaphragm, putting the microscopy specimen on the microscope stage, etc.
 
 ![Screenshot1](https://github.com/XR2Learn/beaconapp-v-lab/assets/48084736/386a52e9-cc67-45cc-b2a2-db1c63cf624d)
