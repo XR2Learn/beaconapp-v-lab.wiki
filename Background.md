@@ -4,7 +4,7 @@ Much research has focused on the development and evaluation of virtual labs acro
 
 Furthermore, virtual labs have also made significant contributions to engineering education. Recently, a virtual lab platform that allowed students to design, simulate, and test electronic circuits remotely was developed. Through a series of experiments, the effectiveness of the platform in improving students' practical skills and problem-solving abilities was evaluated. The results indicated that virtual labs not only provided students with a safe and controlled learning environment but also enabled them to gain valuable hands-on experience, comparable to traditional in-person laboratories[^7].
 
-Overall, these recent works highlight the growing interest in virtual labs and their potential to revolutionise education and research. By leveraging technologies such as simulation and virtual reality, virtual labs offer a wide range of benefits, including enhanced learning outcomes, increased accessibility, and improved engagement.
+Overall, these recent works highlight the growing interest in virtual labs and their potential to revolutionize education and research. By leveraging technologies such as simulation and virtual reality, virtual labs offer a wide range of benefits, including enhanced learning outcomes, increased accessibility, and improved engagement.
 
 [^1]: George Korakakis, Evangelia A. Pavlatou, John A. Palyvos, and Nicolas Spyrellis. 2009. 3D Visualization Types in Multimedia Applications for Science Learning: A Case Study for 8th Grade Students in Greece. Comput. Educ. 52, 2 (February 2009), 390–401. DOI:https://doi.org/10.1016/j.compedu.2008.09.011
 
