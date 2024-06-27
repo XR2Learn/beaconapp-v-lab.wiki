@@ -14,7 +14,7 @@ Overall, these recent works highlight the growing interest in virtual labs and t
 
 [^4]: https://www.labster.com/
 
-[^5]:  http://learnexx.com/
+[^5]: http://learnexx.com/
 
 [^6]: Zeynep Tatli and Alipaşa Ayas. 2010. Virtual laboratory applications in chemistry education. Procedia - Soc. Behav. Sci. 9, (January 2010), 938–942. DOI:https://doi.org/10.1016/j.sbspro.2010.12.263
 
