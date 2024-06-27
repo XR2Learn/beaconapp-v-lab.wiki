@@ -1,3 +1,3 @@
-(problem area, soa, design, discussion)
+V-Lab is a VR educational software developed by Hellenic Open University (HOU) which simulates its onsite biology laboratory. It aims to train students in making use of the lab equipment and conducting virtual experiments at a distance before they use the on-site lab so they can learn by trial and error and explore various possibilities, without the risk of equipment damages and accidents.
 
-TODO
+![](https://houtest-my.sharepoint.com/:i:/g/personal/fanis_eap_gr/Ebie22c0sbNFqXu48DhapCcBvzL21_vh0bDH7tsVLZPF8g?e=opPSBk)
