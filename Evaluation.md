@@ -2,6 +2,8 @@ Previous version of HOU’s virtual biology lab have been evaluated for their ed
 
 ‘Onlabs 2.1’, released in 2017, was more thoroughly evaluated. Two educational methods were used and examined in comparison to each other; the routine on-site lab tutorial method and the use of Onlabs along with a running Skype session. The students who took part produced some particular learning results which were later evaluated with Pre-Tests and Post-Tests. Pre-Tests scores confirmed that students who used Onlabs broadened their baseline knowledge whereas Post-Tests scores demonstrated explicitly that the students who used Onlabs outperformed those who had not used it<sup>[4](#footnote4)</sup><sup>[5](#footnote5)</sup>. The following figure shows the respective charts for the evaluation with Post-Tests.
 
+![evaluation](https://github.com/XR2Learn/beaconapp-v-lab/assets/48084736/b308237d-25f4-4bfb-9b66-db8d4f83a2f4)
+
 **References**
 
 <a name="footnote1">1</a>: John Brooke. 1996. SUS - A Quick and Dirty Usability Scale. In Usability Evaluation in Industry, Patrick W. Jordan, Bruce Thomas, Ian L. McClelland and Bernard A. Weerdmeester (eds.). Taylor & Francis, London, UK, 7.
