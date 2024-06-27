@@ -6,7 +6,6 @@ Furthermore, virtual labs have also made significant contributions to engineerin
 
 Overall, these recent works highlight the growing interest in virtual labs and their potential to revolutionize education and research. By leveraging technologies such as simulation and virtual reality, virtual labs offer a wide range of benefits, including enhanced learning outcomes, increased accessibility, and improved engagement.
 
-### References:
 
 <a name="footnote1">1</a>. George Korakakis, Evangelia A. Pavlatou, John A. Palyvos, and Nicolas Spyrellis. 2009. 3D Visualization Types in Multimedia Applications for Science Learning: A Case Study for 8th Grade Students in Greece. Comput. Educ. 52, 2 (February 2009), 390–401. DOI:https://doi.org/10.1016/j.compedu.2008.09.011
 
