@@ -8,9 +8,14 @@ Overall, these recent works highlight the growing interest in virtual labs and t
 
 **References**
 <a name="footnote1">1</a>. George Korakakis, Evangelia A. Pavlatou, John A. Palyvos, and Nicolas Spyrellis. 2009. 3D Visualization Types in Multimedia Applications for Science Learning: A Case Study for 8th Grade Students in Greece. Comput. Educ. 52, 2 (February 2009), 390–401. DOI:https://doi.org/10.1016/j.compedu.2008.09.011
+
 <a name="footnote2">2</a>: Ross Shegog, Melanie M. Lazarus, Nancy G. Murray, Pamela M. Diamond, Nathalie Sessions, and Eva Zsigmond. 2012. Virtual Transgenics: Using a Molecular Biology Simulation to Impact Student Academic Achievement and Attitudes. Res. Sci. Educ. 42, 5 (October 2012), 875–890. DOI:https://doi.org/10.1007/s11165-011-9216-7
+
 <a name="footnote3">3</a>: Leonard A. Annetta, Meng-Tzu Cheng, and Shawn Holmes. 2010. Assessing Twenty‐First Century Skills through a Teacher-Created Video Game for High School Biology Students. Res. Sci. Technol. Educ. 28, 2 (July 2010), 101–114. DOI:https://doi.org/10.1080/02635141003748358
 <a name="footnote4">4</a>: https://www.labster.com/
+
 <a name="footnote5">5</a>: http://learnexx.com/
+
 <a name="footnote6">6</a>: Zeynep Tatli and Alipaşa Ayas. 2010. Virtual laboratory applications in chemistry education. Procedia - Soc. Behav. Sci. 9, (January 2010), 938–942. DOI:https://doi.org/10.1016/j.sbspro.2010.12.263
+
 <a name="footnote7">7</a>: Lely A. Luengas-C, Luis Felipe Wanumen, and Gloria Andrea Cavanzo. 2021. Teaching Electrical Circuits Through the Virtual Lab. WSEAS Trans. Eng. World 3, (2021), 81–91.
